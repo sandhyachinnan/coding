@@ -1,0 +1,39 @@
+#include<stdio.h>
+int main()
+{
+   int i,j,k,n,rp,r;
+   scanf("%d",&rp);
+   scanf("%d",&n);
+   for(r=1;r<=rp;r++)
+   {
+       for(i=1;i<=n;i++)
+       {
+           for(j=1;j<=i;j++)
+           {
+               printf(" ");
+           }
+           for(k=1;k<=n;k++)
+           {
+               printf("*");
+           }
+           printf("\n");
+       }
+   
+       for(i=n;i>=1;i--)
+       {
+           for(j=1;j<=i;j++)
+           {
+               printf(" ");
+           }
+           for(k=1;k<=n;k++)
+           {
+               printf("*");
+           }
+           printf("\n");
+       }
+   }    
+   
+
+
+    return 0;
+}
