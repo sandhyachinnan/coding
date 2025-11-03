@@ -1,0 +1,11 @@
+Program Description
+Find the Hypotenuse of a right angled triangle with two given sides X,Y.
+#include<stdio.h>
+int main()
+{
+int a,b;
+double c;
+scanf("%d %d",&a,&b);
+c=sqrt(a*a+b*b);
+printf("%.21f",c);
+}
